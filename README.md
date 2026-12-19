@@ -2,6 +2,8 @@
 
 FitnessApp is a web application designed to help users track their fitness data, including steps, calories, and distance. The application uses MongoDB for data storage and Express.js for the server-side framework. The app also includes user authentication and session management.
 
+The React Native emoji letter app lives in [`apps/emoji-letter`](apps/emoji-letter).
+
 ## Features
 
 * User registration and login

@@ -30,14 +30,16 @@ Clean Architecture mit klar getrennten Schichten:
 ## Start
 
 ```bash
-cd emoji-letter
+cd apps/emoji-letter
 npm install
 npm start
 ```
 
+Danach iOS, Android oder Web im Expo-Menü wählen.
+
 ## Tests
 
 ```bash
-cd emoji-letter
+cd apps/emoji-letter
 npm test
 ```
